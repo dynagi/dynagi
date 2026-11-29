@@ -55,19 +55,19 @@ I build AI-powered applications, computer-vision systems and the full-stack prod
 
 <p align="center">
   <img src="assets/stat-1.e08dded3.svg" width="196" alt="Public repositories">
-  <img src="assets/stat-2.1574a39c.svg" width="196" alt="Contributions in the last year">
-  <img src="assets/stat-3.251d323b.svg" width="196" alt="Total commits">
+  <img src="assets/stat-2.f2fe83d1.svg" width="196" alt="Contributions in the last year">
+  <img src="assets/stat-3.792bda85.svg" width="196" alt="Total commits">
   <img src="assets/stat-4.a5272a25.svg" width="196" alt="Languages used">
 </p>
 <p align="center">
-  <img src="assets/languages.83e92684.svg" width="400" alt="Most used languages by code size">
+  <img src="assets/languages.587f0ec4.svg" width="400" alt="Most used languages by code size">
   <a href="https://github.com/dynagi?tab=repositories"><img src="assets/recent.b02d75a7.svg" width="400" alt="Most recently pushed repositories"></a>
 </p>
 
 <!-- ═══════════════════ CONTRIBUTION ACTIVITY ═══════════════════ -->
 <h3 align="center">Contribution Activity</h3>
 <p align="center">
-  <a href="https://github.com/dynagi"><img src="assets/activity-map.76d9cc4b.svg" width="840" alt="Contribution map for @dynagi over the last 12 months, with active days, longest streak and best day."></a>
+  <a href="https://github.com/dynagi"><img src="assets/activity-map.632c5a2a.svg" width="840" alt="Contribution map for @dynagi over the last 12 months, with active days, longest streak and best day."></a>
 </p>
 <p align="center"><sub>My public GitHub contribution calendar, redrawn daily from live data.</sub></p>
 

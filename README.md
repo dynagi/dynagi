@@ -43,7 +43,7 @@
 <a id="about"></a>
 <p align="center">
   <img src="assets/profile-card.882d8397.svg" width="400" alt="Profile: Network Operations at Microland; B.Tech CSE, MIT-WPU, Pune; based in Bangalore, India; builds AI, computer vision and full-stack products; open to AI, vision and full-stack roles.">
-  <a href="https://github.com/dynagi"><img src="assets/github-card.c3e678dd.svg" width="400" alt="GitHub: @dynagi, with public repository count, top languages, member-since date and latest push."></a>
+  <a href="https://github.com/dynagi"><img src="assets/github-card.d943da8d.svg" width="400" alt="GitHub: @dynagi, with public repository count, top languages, member-since date and latest push."></a>
 </p>
 
 I build AI-powered applications, computer-vision systems and the full-stack products around them — recently a finance co-pilot, an exam-paper security platform and a community app. My day job is network operations at Microland, where I'm building depth in infrastructure, cloud and system administration.
@@ -60,14 +60,14 @@ I build AI-powered applications, computer-vision systems and the full-stack prod
   <img src="assets/stat-4.a5272a25.svg" width="196" alt="Languages used">
 </p>
 <p align="center">
-  <img src="assets/languages.436818ba.svg" width="400" alt="Most used languages by code size">
-  <a href="https://github.com/dynagi?tab=repositories"><img src="assets/recent.f1b4526a.svg" width="400" alt="Most recently pushed repositories"></a>
+  <img src="assets/languages.a59772eb.svg" width="400" alt="Most used languages by code size">
+  <a href="https://github.com/dynagi?tab=repositories"><img src="assets/recent.f4f33e08.svg" width="400" alt="Most recently pushed repositories"></a>
 </p>
 
 <!-- ═══════════════════ CONTRIBUTION ACTIVITY ═══════════════════ -->
 <h3 align="center">Contribution Activity</h3>
 <p align="center">
-  <a href="https://github.com/dynagi"><img src="assets/activity-map.8d04417c.svg" width="840" alt="Contribution map for @dynagi over the last 12 months, with active days, longest streak and best day."></a>
+  <a href="https://github.com/dynagi"><img src="assets/activity-map.e6c6dd21.svg" width="840" alt="Contribution map for @dynagi over the last 12 months, with active days, longest streak and best day."></a>
 </p>
 <p align="center"><sub>My public GitHub contribution calendar, redrawn daily from live data.</sub></p>
 
